@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Blusa Canelada</title>
+  <desc id="desc">Ilustração provisória de uma blusa canelada bege.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf5ec"/>
+      <stop offset="1" stop-color="#e6d5bd"/>
+    </linearGradient>
+    <pattern id="ribs" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#b7936b"/>
+      <rect width="5" height="16" fill="#a47c53" opacity=".45"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="218" r="96" fill="#e8bca3"/>
+  <path d="M300 310 Q400 352 500 310 L550 700 Q400 750 250 700 Z" fill="url(#ribs)"/>
+  <path d="M305 320 L205 545" stroke="#a47c53" stroke-width="60" stroke-linecap="round"/>
+  <path d="M495 320 L595 545" stroke="#a47c53" stroke-width="60" stroke-linecap="round"/>
+  <path d="M350 319 Q400 372 450 319" fill="#e8bca3"/>
+  <text x="400" y="950" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#795735">IMAGEM DEMONSTRATIVA</text>
+</svg>

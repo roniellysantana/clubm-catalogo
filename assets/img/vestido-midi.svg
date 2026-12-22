@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Vestido Midi</title>
+  <desc id="desc">Ilustração provisória de um vestido midi rosé.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9edf1"/>
+      <stop offset="1" stop-color="#ead0d8"/>
+    </linearGradient>
+    <linearGradient id="dress" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b85f79"/>
+      <stop offset="1" stop-color="#7e304b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="210" r="92" fill="#f0c9b5"/>
+  <path d="M320 275 Q400 320 480 275 L520 460 L610 850 Q500 910 400 910 Q300 910 190 850 L280 460 Z" fill="url(#dress)"/>
+  <path d="M320 282 L228 410" stroke="#7e304b" stroke-width="54" stroke-linecap="round"/>
+  <path d="M480 282 L572 410" stroke="#7e304b" stroke-width="54" stroke-linecap="round"/>
+  <path d="M280 462 Q400 500 520 462" fill="none" stroke="#e6a9ba" stroke-width="18"/>
+  <text x="400" y="950" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#6f253c">IMAGEM DEMONSTRATIVA</text>
+</svg>
